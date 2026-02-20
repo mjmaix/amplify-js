@@ -16,15 +16,15 @@
   "devDependencies": {
     "autoprefixer": "^9.5.1",
     "copyfiles": "^2.1.0",
-    "css-loader": "^2.1.1",
-    "dts-css-modules-loader": "^1.0.1",
-    "mini-css-extract-plugin": "^0.6.0",
+    "css-loader": "^7.1.4",
+    "dts-css-modules-loader": "^1.2.5",
+    "mini-css-extract-plugin": "^2.10.0",
     "postcss-loader": "^3.0.0",
     "rimraf": "^2.6.3",
     "style-loader": "^0.23.1",
     "ts-loader": "^5.4.4",
-    "webpack": "^4.30.0",
-    "webpack-cli": "^3.3.1"
+    "webpack": "^5.105.2",
+    "webpack-cli": "^6.0.1"
   },
   "postcss": {
     "plugins": {
